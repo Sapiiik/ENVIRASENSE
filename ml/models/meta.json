@@ -1,0 +1,112 @@
+{
+  "model_name": "LogisticRegression",
+  "features": [
+    "t_mean",
+    "h_mean",
+    "t_slope",
+    "h_slope",
+    "heat_index",
+    "ldr_dark_ratio",
+    "pir_ratio",
+    "pir_edges",
+    "secs_since_motion",
+    "ir_ratio",
+    "ir_edges"
+  ],
+  "labels": [
+    "BOROS",
+    "GERAH",
+    "KOSONG",
+    "NYAMAN"
+  ],
+  "window_s": 15,
+  "hop_s": 3,
+  "trim_s": 30.0,
+  "feature_config": "B",
+  "since_motion_cap": 30.0,
+  "since_motion_used": true,
+  "impute": {
+    "t_mean": 31.2,
+    "h_mean": 64.926667,
+    "t_slope": 0.0,
+    "h_slope": 0.0,
+    "heat_index": 38.109447,
+    "ldr_dark_ratio": 0.0,
+    "pir_ratio": 0.0,
+    "pir_edges": 0.0,
+    "secs_since_motion": 30.0,
+    "ir_ratio": 0.0,
+    "ir_edges": 0.0
+  },
+  "allow_nan": false,
+  "sklearn_version": "1.9.1",
+  "created": "2026-12-04",
+  "seed": 42,
+  "train_sessions": [
+    "S01_BOROS_20261204-1301",
+    "S01_GERAH_20261204-1608",
+    "S01_KOSONG_20261204-1555",
+    "S01_NYAMAN_20261204-1137",
+    "S02_BOROS_20261204-1636",
+    "S02_GERAH_20261204-1741",
+    "S02_KOSONG_20261204-1623",
+    "S02_NYAMAN_20261204-2007",
+    "S03_BOROS_20261204-1710",
+    "S03_GERAH_20261204-1753",
+    "S03_KOSONG_20261204-1647",
+    "S03_NYAMAN_20261204-2032"
+  ],
+  "n_train_windows": 1392,
+  "dataset_file": "data/processed/features.csv",
+  "dataset_sha256": "0def4f8c4ad28408224680e8fd53fe65b40d2782b02b0509b724b4e3ec92e3c5",
+  "params": {
+    "memory": null,
+    "steps": "[('scaler', StandardScaler()), ('clf', LogisticRegression(max_iter=5000, random_state=42))]",
+    "transform_input": null,
+    "verbose": false,
+    "scaler__copy": true,
+    "scaler__with_mean": true,
+    "scaler__with_std": true,
+    "clf__C": 1.0,
+    "clf__class_weight": null,
+    "clf__dual": false,
+    "clf__fit_intercept": true,
+    "clf__intercept_scaling": 1,
+    "clf__l1_ratio": 0.0,
+    "clf__max_iter": 5000,
+    "clf__n_jobs": null,
+    "clf__penalty": "deprecated",
+    "clf__random_state": 42,
+    "clf__solver": "lbfgs",
+    "clf__tol": 0.0001,
+    "clf__verbose": 0,
+    "clf__warm_start": false
+  },
+  "metrics": {
+    "evaluation": "LOSO (leave-one-session-number-out, 3 fold) + holdout (train S01+S02, test S03)",
+    "feature_config": "B",
+    "loso_mean": {
+      "accuracy": 0.9899425287356323,
+      "precision_macro": 0.9910256410256411,
+      "recall_macro": 0.9899425287356323,
+      "f1_macro": 0.9900722673893405
+    },
+    "loso_std": {
+      "accuracy": 0.014223412265246633,
+      "precision_macro": 0.01269166017514317,
+      "recall_macro": 0.014223412265246633,
+      "f1_macro": 0.014039934101608252
+    },
+    "holdout": {
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    },
+    "replay_f1_mean": 0.987848821210584,
+    "transition_latency_median_s": 19.0,
+    "transition_latency_max_s": 40.0,
+    "transitions_within_30s": "13/15"
+  },
+  "note": "Model deploy dilatih ulang pada 12 sesi. Angka di 'metrics' berasal dari evaluasi LOSO / holdout (model dilatih tanpa sesi test), bukan dari model deploy ini."
+}

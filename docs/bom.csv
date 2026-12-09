@@ -1,0 +1,22 @@
+ide,komponen,qty,status,harga_satuan_rp,subtotal_rp,sumber,catatan
+SEMUA,ESP32 DevKit,1,kit (asumsi),0,0,-,asumsi kit standar; tim konfirmasi
+SEMUA,DHT11 / LDR / PIR HC-SR501 / LED / buzzer / relay 1ch / OLED SSD1306 / breadboard / jumper / resistor,1 set,kit (asumsi),0,0,-,asumsi kit standar; tim konfirmasi
+1-FanCare,Modul MPU6050 GY-521,1,beli,29000,29000,https://tokopedia.com/khursiot/gy-521-mpu-6050-3-axis-accelerometer-gyroscope-arduino-raspberry-pi,snapshot hasil WebSearch 2026-12-01; kisaran listing Rp18.900-79.000; perlu verifikasi di halaman produk
+1-FanCare,Modul INA219 (26V 3.2A I2C),1,beli,22900,22900,https://www.tokopedia.com/efst/ina219-current-sensor-arus-dc-26v-3a-i2c-12bit-adc,snapshot hasil WebSearch; varian lain Rp22.000-52.500; perlu verifikasi
+1-FanCare,Kipas DC 5V 40x40x10 mm,2,beli,9595,19190,https://www.tokopedia.com/dw-store/etalase/sold,snapshot hasil WebSearch; listing baru terjual 2 unit; 1 unit uji + 1 cadangan; perlu verifikasi
+1-FanCare,Modul mikrofon GY-MAX4466 (opsional),1,beli (opsional),17500,17500,https://www.tokopedia.com/ichibot/gy-max4466-max4466-sound-sensor-suara-modul,harga diskon (normal Rp28.000) saat pencarian; fitur audio opsional; perlu verifikasi
+1-FanCare,Selotip / koin / klip kertas / strip kertas HVS / spons,1 set,sudah ada (asumsi),0,0,-,bahan pemicu kelas; barang rumah tangga
+1-FanCare,Jumper kabel 20-30 cm tambahan + double tape busa,1 set,beli,15000,15000,-,"estimasi, perlu verifikasi"
+2-PintuGuard,Modul MPU6050 GY-521,1,beli,29000,29000,https://tokopedia.com/khursiot/gy-521-mpu-6050-3-axis-accelerometer-gyroscope-arduino-raspberry-pi,sama dengan ide 1 (bisa dipakai bersama); perlu verifikasi
+2-PintuGuard,Sensor pintu magnetic reed MC-38,1,beli,6000,6000,https://www.tokopedia.com/cncstorejogja/sensor-pintu-jendela-door-window-magnet-magnetic-reedswitch-mc-38-mc38,listing tipe Normally Close; listing lain Rp23.000; perlu verifikasi tipe NO/NC
+2-PintuGuard,Kabel jumper panjang 30-50 cm + cable tie + double tape,1 set,beli,15000,15000,-,"estimasi, perlu verifikasi"
+3-HematKos,Modul INA219 (26V 3.2A I2C),1,beli,22900,22900,https://www.tokopedia.com/efst/ina219-current-sensor-arus-dc-26v-3a-i2c-12bit-adc,perlu verifikasi
+3-HematKos,Kipas angin USB mini (beban 1),1,beli,34700,34700,https://www.lazada.co.id/trending/Desk-Fans-Top-AddToCart/791305487,snapshot Lazada trending; kisaran Rp20.000-50.000; perlu verifikasi
+3-HematKos,Lampu LED USB (beban 2),1,beli,15000,15000,-,"estimasi, perlu verifikasi"
+3-HematKos,Breakout USB male-female / kabel USB yang bisa dipotong,1,beli,10000,10000,-,"estimasi, perlu verifikasi; INA219 dipasang seri di jalur 5V"
+4-UdaraKos,Modul sensor gas MQ-135,1,beli,25000,25000,https://www.tokopedia.com/digpart/mq-135-mq135-modul-sensor-gas-dan-kualitas-udara,snapshot hasil WebSearch; kisaran Rp20.132-126.343; perlu verifikasi
+4-UdaraKos,Resistor pembagi tegangan AO 5V ke 3.3V,2,kit (asumsi),0,0,-,pakai resistor kit
+5-PosturMeja,Sensor ultrasonik HC-SR04,2,beli,12700,25400,https://www.tokopedia.com/find (beberapa listing HC-SR04),"snapshot hasil WebSearch; kisaran Rp10.477-34.500; toko tidak teridentifikasi -> estimasi, perlu verifikasi"
+5-PosturMeja,Lampu LED USB meja (beban relay),1,beli,15000,15000,-,"estimasi, perlu verifikasi"
+5-PosturMeja,Bracket/penyangga sensor (karton/akrilik bekas),1,sudah ada (asumsi),0,0,-,DIY
+TOTAL-REKOMENDASI,Ide 1 + Ide 2 (MPU6050 dipakai bersama; tanpa MAX4466),-,ringkasan,-,107090,-,"29.000+22.900+19.190+15.000+6.000+15.000; belum termasuk ongkir (estimasi Rp20.000-40.000, perlu verifikasi); jauh di bawah batas Rp1.000.000"
